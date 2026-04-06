@@ -12,14 +12,6 @@ import java.util.Set;
 
 /**
  * Manual testing program for Task 9.1: Test all board types in manual mode
- * 
- * This program creates English, Diamond, and Hexagon boards with sizes 5, 7, 9
- * and verifies:
- * - Board shapes match Sprint 2
- * - Move validation matches Sprint 2
- * - Visual feedback (selection, hover, highlights) works
- * 
- * Requirements: 8.1, 8.2, 8.3, 8.6
  */
 public class ManualBoardTest {
 
