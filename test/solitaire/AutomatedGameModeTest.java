@@ -11,7 +11,7 @@ import static org.junit.jupiter.api.Assertions.*;
 
 /**
  * Unit tests for AutomatedGameMode class.
- * Tests automated gameplay, AI move selection, and game termination.
+ * Tests automated gameplay, move selection, and game termination.
  */
 public class AutomatedGameModeTest {
 
@@ -22,7 +22,6 @@ public class AutomatedGameModeTest {
         mode = new AutomatedGameMode();
     }
 
-    // ==================== Initialization Tests ====================
 
     @Test
     @DisplayName("Test initialization with English board")
@@ -63,7 +62,6 @@ public class AutomatedGameModeTest {
         assertEquals("Automated", mode.getModeName(), "Mode name should be 'Automated'");
     }
 
-    // ==================== Cell Click Tests ====================
 
     @Test
     @DisplayName("Test handleCellClick always returns false")
@@ -90,7 +88,6 @@ public class AutomatedGameModeTest {
             "Status should remain PLAYING");
     }
 
-    // ==================== Autoplay Tests ====================
 
     @Test
     @DisplayName("Test autoplay executes one move")
@@ -181,7 +178,6 @@ public class AutomatedGameModeTest {
             "Peg count should not change when game is over");
     }
 
-    // ==================== Win/Loss Detection Tests ====================
 
     @Test
     @DisplayName("Test win condition detection")
@@ -250,7 +246,6 @@ public class AutomatedGameModeTest {
             "History should not grow after game ends");
     }
 
-    // ==================== Undo Tests ====================
 
     @Test
     @DisplayName("Test undo reverses autoplay move")
@@ -326,7 +321,6 @@ public class AutomatedGameModeTest {
             "History should be empty");
     }
 
-    // ==================== Edge Cases ====================
 
     @Test
     @DisplayName("Test autoplay on small board")
@@ -412,7 +406,6 @@ public class AutomatedGameModeTest {
             "Status should match");
     }
 
-    // ==================== Randomness Tests ====================
 
     @Test
     @DisplayName("Test autoplay makes progress over multiple games")
