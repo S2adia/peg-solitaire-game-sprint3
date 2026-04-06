@@ -1,0 +1,23 @@
+# Compiled output
+out/
+*.class
+
+# IDE files
+.idea/
+*.iml
+
+# JUnit
+junit-platform-console-standalone.jar
+junit.jar
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+sources.txt
+sources_clean.txt
+
